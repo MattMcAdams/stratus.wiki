@@ -1,0 +1,1 @@
+Documentation for this project is generated with [Sassdoc](http://sassdoc.com/). This document serves as a guide to how documentation in this project should be formatted, but if you'd like to know more about the available annotations, please refer to the [Sassdoc documentation](http://sassdoc.com/annotations/).
